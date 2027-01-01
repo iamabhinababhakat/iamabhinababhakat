@@ -9,6 +9,10 @@ I'm a Python developer in New Delhi, India. I build web scrapers, APIs and data 
 <!-- PROJECTS:START -->
 | Project | About | Language |
 | --- | --- | --- |
+| [web-scraping-projects](https://github.com/iamabhinababhakat/web-scraping-projects) | Web scraping and data extraction projects in Python |  |
+| [python-api-projects](https://github.com/iamabhinababhakat/python-api-projects) | REST APIs built with Python |  |
+| [data-analytics-projects](https://github.com/iamabhinababhakat/data-analytics-projects) | Data cleaning, analysis and visualisation projects in Python |  |
+| [python-mini-projects](https://github.com/iamabhinababhakat/python-mini-projects) | Small Python tools and automation scripts |  |
 <!-- PROJECTS:END -->
 
 ## 🛠️ Tools
