@@ -15,6 +15,24 @@ I enjoy using technical skills to solve problems, improve processes and support 
 
 💼 **Open to work and freelance projects.** I'm looking for on-site or hybrid roles in New Delhi and other locations.
 
+## 💼 Work Experience
+
+### Python Developer, X-Byte Enterprises Crawling
+
+- Built automated scraping pipelines with Selenium and Scrapy that process over 50,000 records a day, making data extraction 30% more efficient
+- Collected data from more than 20 dynamic websites and mobile platforms with 99% accuracy
+- Improved pipeline performance and cut script failures by 40%
+- Integrated more than five REST APIs to streamline data delivery to clients
+- Managed over 500 GB of data in MySQL and MongoDB
+
+### Data Analyst Intern, 1FS Advisors
+
+*February 2024 – September 2024*
+
+- Analysed data with Python and SQL to find trends that led to a 15% improvement in process efficiency
+- Designed more than 10 interactive dashboards and reports in Power BI and Excel for five department heads
+- Automated data collection, cleaning and validation from three main sources, saving 15 hours of manual entry a week
+
 ## 📂 Projects
 
 <!-- PROJECTS:START -->
@@ -28,14 +46,19 @@ I enjoy using technical skills to solve problems, improve processes and support 
 
 ## 🛠️ Tools
 
-- **Languages:** Python, SQL
+- **Languages:** Python, SQL, R
 - **Web and APIs:** Django, FastAPI
-- **Scraping and automation:** Selenium, Playwright, Beautiful Soup, Requests
+- **Scraping and automation:** Selenium, Scrapy, Playwright, Beautiful Soup, Requests
 - **Data:** Pandas, NumPy, Matplotlib
 - **Dashboards:** Tableau, Power BI, Excel
-- **Databases:** MongoDB, SQLite
+- **Databases:** MySQL, MongoDB, SQLite
+- **Other:** Git, Jupyter Notebook
 
-## 🎓 Certifications
+## 🎓 Education
+
+- Bachelor of Commerce, Indira Gandhi National Open University (IGNOU)
+
+## 📜 Certifications
 
 - [Google Data Analytics Specialization](https://www.coursera.org/account/accomplishments/specialization/certificate/W6DRCHLHZZNL), Coursera, 2023
 - [Prepare, Clean, Transform, and Load Data using Power BI](https://www.coursera.org/account/accomplishments/certificate/6U7KWW9AMLJ9), Coursera, 2022
