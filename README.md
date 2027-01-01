@@ -4,6 +4,13 @@ I'm a Python developer in New Delhi, India. I build web scrapers, APIs and data 
 
 💼 Open to work and freelance projects.
 
+## 📂 Projects
+
+<!-- PROJECTS:START -->
+| Project | About | Language |
+| --- | --- | --- |
+<!-- PROJECTS:END -->
+
 ## 🛠️ Tools
 
 - **Language:** Python
