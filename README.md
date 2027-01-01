@@ -26,12 +26,6 @@ I enjoy using technical skills to solve problems, improve processes and support 
 | [python-mini-projects](https://github.com/iamabhinababhakat/python-mini-projects) | Small Python tools and automation scripts |  |
 <!-- PROJECTS:END -->
 
-## 📊 Dashboards
-
-- [Netflix](https://public.tableau.com/app/profile/abhinaba.bhakat/viz/NetflixDashboard_16753333611510/Netflix): titles by country, genre and rating
-- [Space missions](https://public.tableau.com/app/profile/abhinaba.bhakat/viz/SpaceMission_16759255074580/Dashboard1): success rate by agency, launch site conditions and mission status
-- [Video game sales](https://public.tableau.com/app/profile/abhinaba.bhakat/viz/VGSales_16760192186710/Dashboard1): sales by genre and year, with the top titles, platforms and publishers
-
 ## 🛠️ Tools
 
 - **Languages:** Python, SQL
