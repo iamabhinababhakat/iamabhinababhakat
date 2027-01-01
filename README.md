@@ -11,3 +11,7 @@ I'm a Python developer in New Delhi, India. I build web scrapers, APIs and data 
 - **Scraping:** Requests, BeautifulSoup
 - **Data:** pandas, Matplotlib
 - **Databases:** SQLite, MongoDB
+
+## 🤝 Connect with me
+
+- [LinkedIn](https://in.linkedin.com/in/abhinaba-bhakat-0b1a77114)
